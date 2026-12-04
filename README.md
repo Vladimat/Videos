@@ -10,8 +10,8 @@
 ![Он же, научившись вставать, учится держать удары](final.gif)
 
 # Обучение T800 удару Low kick
-Среда обучения - Isaac Lab
-Sim to Sim - MuJoCo
+* Среда обучения - Isaac Lab
+* Sim to Sim - MuJoCo
 
 * Обучение:
 
