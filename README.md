@@ -11,6 +11,7 @@
 
 # Обучение T800 удару Low kick
   Среда обучения - Isaac Lab
+  
   Sim to Sim - MuJoCo
 
 * Обучение:
