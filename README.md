@@ -1,7 +1,8 @@
-# Videos
-Just few demos of my works.
+# Деио
+Просто некоторые примеры моих работ
 
-# RL of wheeled biped
+# Обучение с подкреплением. Двуногий бипед учится вставать и стоять, выдерживая удары
+![Демонстрация работы](episode_2_004148.gif)
 
 # T800 Low kick : in training and in real
 
